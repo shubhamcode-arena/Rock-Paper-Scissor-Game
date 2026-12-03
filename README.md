@@ -8,13 +8,16 @@ Computer makes a random choice (no hidden logic or bias)
 Input is case-insensitive and ignores extra spaces (Rock, rock, ROCK all work)
 Clear result messages explaining why someone won (e.g. "Paper Covers Rock")
 Handles invalid input with an error message
+
 📁 Project Structure
 Rock Paper Scissor Game/
 ├── Rock paper scissor game.py   # Main game script
 └── README.md                    # Project documentation
+
 🛠️ Requirements
 Python 3.6 or higher
 No external libraries needed (uses only the built-in random module)
+
 🚀 Usage
 Clone or download this project:
 bash
@@ -27,6 +30,7 @@ Enter your choice when prompted:
 Enter Your Choice (Rock, Paper, Scissor): rock
 User Choice = rock, Computer Choice = scissor
 Rock Smashes Scissor: You Win
+
 📜 Game Rules
 Your Choice	Computer Choice	Result
 Rock	Rock	Tie
@@ -38,6 +42,7 @@ Paper	Scissor	Computer wins (Scissor cuts Paper)
 Scissor	Scissor	Tie
 Scissor	Rock	Computer wins (Rock smashes Scissor)
 Scissor	Paper	You win (Scissor cuts Paper)
+
 🔗 How It Works
 Input from user: the player types Rock, Paper, or Scissor
 Computer choice: random.choice() picks one item from the list
@@ -52,6 +57,7 @@ Both choices are converted to lowercase so they can be compared reliably.
 Type Scissor (singular), exactly as shown in the prompt. "Scissors" will not be recognized.
 Any other input prints Unexpected Error.
 The game runs for one round and then exits. Run the script again to play another round.
+
 🔮 Future Improvements
 [ ] Add a loop so the player can play multiple rounds
 [ ] Keep a scoreboard (wins, losses, ties)
@@ -59,10 +65,9 @@ The game runs for one round and then exits. Run the script again to play another
 [ ] Show a friendlier message for invalid input and ask again
 [ ] Add a "Play again? (y/n)" option
 [ ] Build a GUI version (Tkinter / Pygame)
-📄 License
 
+📄 License
 This project is open source and available under the MIT License.
 
 👤 Author
-
-Your Name
+SHUBHAM
